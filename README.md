@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:03070B,35:06202A,70:07566A,100:00D9FF&text=AUREL&fontColor=EAFBFF&fontSize=56&fontAlignY=28&desc=BEYOND%20TIME.%20BEYOND%20LIMITS.&descAlignY=51&descSize=14&animation=fadeIn" alt="AUREL — Beyond Time" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:03070B,35:06202A,70:07566A,100:00D9FF&text=AUREL&fontColor=EAFBFF&fontSize=76&fontAlignY=38&desc=BEYOND%20TIME.%20BEYOND%20LIMITS.&descAlignY=61&descSize=16&animation=fadeIn" alt="AUREL — Beyond Time" />
 
 <br/>
 
@@ -14,12 +14,12 @@ A dark, futuristic product experience shaped around precision, motion and intell
 
 <br/>
 
-<a href="https://github.com/Drash011/AUREL-Watch-Website">
-  <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-0B1720?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore repository"/>
+<a href="https://aurel-watch-website-nine.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-00D9FF?style=for-the-badge&logo=vercel&logoColor=061018" alt="Open live AUREL website"/>
 </a>
 &nbsp;
 <a href="https://github.com/Drash011/AUREL-Watch-Website">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE-00D9FF?style=for-the-badge&logo=github&logoColor=061018" alt="View source code"/>
+  <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-0B1720?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore repository"/>
 </a>
 
 <br/><br/>
@@ -233,7 +233,7 @@ AUREL is a React + Vite application and can be deployed to a static hosting plat
 
 After deployment, add the generated public URL to the repository's **About** section and to this README.
 
-**Live preview:** _Add your deployed URL here when available._
+**Live preview:** [https://aurel-watch-website-nine.vercel.app/](https://aurel-watch-website-nine.vercel.app/)
 
 ---
 
@@ -255,6 +255,10 @@ When extending or deploying the experience, keep these principles in mind:
 
 <div align="center">
 
+<a href="https://aurel-watch-website-nine.vercel.app/">
+  <img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-00D9FF?style=for-the-badge&logo=vercel&logoColor=061018" alt="Visit live AUREL website"/>
+</a>
+&nbsp;
 <a href="https://github.com/Drash011/AUREL-Watch-Website">
   <img src="https://img.shields.io/badge/GITHUB-EXPLORE_AUREL-111820?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository"/>
 </a>
