@@ -1,0 +1,578 @@
+.specifications-section {
+    position: relative;
+    width: 100%;
+    padding: 150px 0 110px;
+    overflow: hidden;
+    background: radial-gradient( ellipse at 15% 50%, rgba(25, 115, 150, 0.09), transparent 38%), radial-gradient( ellipse at 90% 20%, rgba(48, 94, 145, 0.07), transparent 35%), #05080c;
+}
+
+.specifications-container {
+    position: relative;
+    width: min(1380px, 90%);
+    margin: 0 auto;
+}
+
+.specifications-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.specifications-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #a5b7c5;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.specifications-eyebrow-line {
+    width: 30px;
+    height: 1px;
+    background: #52e5ff;
+    box-shadow: 0 0 12px #52e5ff;
+}
+
+.specifications-heading {
+    display: flex;
+    flex-direction: column;
+    margin-top: 75px;
+    overflow: hidden;
+}
+
+.specifications-heading-line {
+    display: block;
+    color: #edf7ff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(48px, 8.5vw, 112px);
+    font-weight: 600;
+    line-height: 0.98;
+    letter-spacing: -3px;
+}
+
+.specifications-heading-accent {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(82, 229, 255, 0.75);
+}
+
+.specifications-intro {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.specifications-intro p {
+    max-width: 510px;
+    margin: 0;
+    color: #8999a7;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.specifications-intro-label {
+    color: #52e5ff;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.specifications-main {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 85px;
+    margin-top: 95px;
+}
+
+.specifications-visual {
+    position: relative;
+    min-width: 0;
+    height: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(82, 229, 255, 0.12);
+    background: radial-gradient( circle at center, rgba(32, 126, 164, 0.17), transparent 48%), linear-gradient(145deg, rgba(14, 27, 38, 0.85), rgba(4, 9, 14, 0.98));
+}
+
+.specifications-visual-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    opacity: 0.25;
+    background-image: linear-gradient(rgba(82, 229, 255, 0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(82, 229, 255, 0.12) 1px, transparent 1px);
+    background-size: 38px 38px;
+    mask-image: radial-gradient(ellipse at center, black, transparent 78%);
+}
+
+.specifications-visual-glow {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(37, 174, 216, 0.16);
+    filter: blur(85px);
+    animation: specificationsGlow 5s ease-in-out infinite alternate;
+}
+
+.specifications-visual-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid rgba(82, 229, 255, 0.24);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.specifications-ring-one {
+    width: 340px;
+    height: 340px;
+    border-style: dashed;
+    animation: specificationsRotate 35s linear infinite;
+}
+
+.specifications-ring-two {
+    width: 255px;
+    height: 255px;
+    border-color: rgba(82, 229, 255, 0.38);
+    animation: specificationsRotateReverse 35s linear infinite;
+}
+
+.specifications-product-mark {
+    position: relative;
+    z-index: 2;
+    width: 165px;
+    height: 165px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid rgba(82, 229, 255, 0.65);
+    border-radius: 50%;
+    background: radial-gradient( circle at 35% 25%, rgba(82, 229, 255, 0.2), transparent 65%), linear-gradient(145deg, #172e3c, #071019 75%);
+    box-shadow: 0 0 40px rgba(82, 229, 255, 0.15), inset 0 0 35px rgba(82, 229, 255, 0.12);
+    animation: specificationsFloat 4s ease-in-out infinite;
+}
+
+.specifications-product-mark span {
+    color: #e8fbff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 75px;
+    font-weight: 600;
+    line-height: 0.9;
+    text-shadow: 0 0 25px rgba(82, 229, 255, 0.8);
+}
+
+.specifications-product-mark small {
+    color: #52e5ff;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.specifications-visual-label {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #a4c0ce;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.specifications-label-top {
+    top: 24%;
+    left: 9%;
+}
+
+.specifications-label-bottom {
+    right: 8%;
+    bottom: 25%;
+    color: #52e5ff;
+}
+
+.specifications-label-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #52e5ff;
+    box-shadow: 0 0 12px #52e5ff;
+}
+
+.specifications-visual-index {
+    position: absolute;
+    bottom: 23px;
+    left: 24px;
+    color: #607887;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.specifications-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.specification-category {
+    padding: 27px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1)
+}
+
+.specification-category:first-child {
+    padding-top: 0;
+}
+
+.specification-category-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 22px;
+}
+
+.specification-number {
+    color: #52e5ff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.specification-category-heading h3 {
+    margin: 0;
+    color: #eaf6ff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.specification-count {
+    margin-left: auto;
+    color: #607887;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.specification-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.specification-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.045);
+}
+
+.specification-item:last-child {
+    border-bottom: none;
+}
+
+.specification-item-name {
+    color: #8295a2;
+    font-size: 12px;
+}
+
+.specification-item-value {
+    color: #d4e5ee;
+    font-size: 11px;
+    text-align: right;
+}
+
+.specifications-note {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 75px;
+    padding: 22px 25px;
+    border: 1px solid rgba(82, 229, 255, 0.12);
+    background: rgba(82, 229, 255, 0.035);
+}
+
+.specifications-note-symbol {
+    flex-shrink: 0;
+    color: #52e5ff;
+    font-size: 23px;
+}
+
+.specifications-note p {
+    flex: 1;
+    margin: 0;
+    color: #8395a2;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.specifications-note-index {
+    color: #52e5ff;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+@keyframes specificationsRotate {
+    from {
+        transform: translate(-50%, 50%) rotate((0deg));
+    }
+    to {
+        transform: translate(-50%, 50%) rotate((360deg));
+    }
+}
+
+@keyframes specificationsRotateReverse {
+    from {
+        transform: translate(-50%, 50%) rotate((360deg));
+    }
+    to {
+        transform: translate(-50%, 50%) rotate((0deg));
+    }
+}
+
+@keyframes specificationsFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes specificationsGlow {
+    from {
+        opacity: 0.5;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 1100px) {
+    .specifications-main {
+        gap: 45px;
+    }
+    .specifications-visual {
+        height: 520px;
+    }
+    .specifications-ring-one {
+        width: 290px;
+        height: 290px;
+    }
+    .specifications-ring-two {
+        width: 220px;
+        height: 220px;
+    }
+    .specifications-product-mark {
+        width: 145px;
+        height: 145px;
+    }
+    .specifications-product-mark span {
+        font-size: 65px;
+    }
+    .specification-category-heading h3 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 850px) {
+    .specifications-section {
+        padding: 110px 0 80px;
+    }
+    .specifications-heading {
+        margin-top: 60px;
+    }
+    .specifications-heading-line {
+        letter-spacing: -3px;
+    }
+    .specifications-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+    }
+    .specifications-main {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        margin-top: 65px;
+    }
+    .specifications-visual {
+        height: 450px;
+    }
+    .specifications-list {
+        width: 100%;
+    }
+    .specifications-note {
+        margin-top: 55px;
+    }
+}
+
+@media (max-width: 550px) {
+    .specifications-section {
+        padding: 90px 0 65px;
+    }
+    .specifications-container {
+        width: 90%;
+    }
+    .specifications-topline {
+        align-items: flex-start;
+    }
+    .specifications-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+    .specifications-eyebrow-line {
+        width: 20px;
+    }
+    .specifications-index {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+    .specifications-heading {
+        margin-top: 50px;
+    }
+    .specifications-heading-line {
+        font-size: clamp(38px, 10vw, 54px);
+        letter-spacing: -2px;
+    }
+    .specifications-intro {
+        margin-top: 25px;
+    }
+    .specifications-intro p {
+        font-size: 13px;
+    }
+    .specifications-intro-label {
+        font-size: 8px;
+    }
+    .specifications-main {
+        gap: 35px;
+        margin-top: 45px;
+    }
+    .specifications-visual {
+        height: 370px;
+    }
+    .specifications-ring-one {
+        width: 265px;
+        height: 265px;
+    }
+    .specifications-ring-two {
+        width: 205px;
+        height: 205px;
+    }
+    .specifications-product-mark {
+        width: 125px;
+        height: 125px;
+    }
+    .specifications-product-mark span {
+        font-size: 55px;
+    }
+    .specifications-label-top {
+        top: 17%;
+        left: 6%;
+    }
+    .specifications-label-bottom {
+        right: 5%;
+        bottom: 17%;
+    }
+    .specifications-visual-label {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+    .specifications-visual-index {
+        bottom: 15px;
+        left: 15px;
+        font-size: 7px;
+    }
+    .specification-category {
+        padding: 23px 0;
+    }
+    .specification-category-heading {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+    .specification-category-heading h3 {
+        font-size: 17px;
+    }
+    .specification-count {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+    .specification-item {
+        gap: 12px;
+        padding: 11px 0;
+    }
+    .specification-item-name {
+        font-size: 11px;
+    }
+    .specification-item-value {
+        max-width: 55%;
+        font-size: 10px;
+    }
+    .specifications-note {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 40px;
+        padding: 18px;
+    }
+    .specifications-note p {
+        flex-basis: calc(100% - 40px);
+        font-size: 10px;
+    }
+    .specifications-note-index {
+        margin-left: 35px;
+    }
+}
+
+@media (max-width: 360px) {
+    .specifications-heading-line {
+        font-size: 34px;
+    }
+    .specifications-visual {
+        height: 330px;
+    }
+    .specifications-ring-one {
+        width: 235px;
+        height: 235px;
+    }
+    .specifications-ring-two {
+        width: 180px;
+        height: 180px;
+    }
+    .specifications-product-mark {
+        width: 110px;
+        height: 110px;
+    }
+    .specifications-product-mark span {
+        font-size: 48px;
+    }
+    .specification-category-heading h3 {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .specifications-visual-ring,
+    .specifications-product-mark,
+    .specifications-visual-glow {
+        animation: none;
+    }
+}

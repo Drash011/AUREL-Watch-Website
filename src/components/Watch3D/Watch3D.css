@@ -1,0 +1,88 @@
+.watch3d-canvas {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+    isolation: isolate;
+    cursor: grab;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.watch3d-canvas:active {
+    cursor: grabbing;
+}
+
+.watch3d-canvas canvas {
+    position: relative;
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    outline: none;
+    background: transparent;
+    touch-action: pan-y;
+}
+
+.hero-watch-canvas {
+    position: relative;
+    width: 100%;
+    height: 590px;
+    min-width: 0;
+    overflow: visible;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-watch-canvas .watch3d-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 1100px) {
+    .hero-watch-canvas {
+        height: 540px;
+    }
+    .watch3d-canvas {
+        min-height: 460px;
+    }
+}
+
+@media (max-width: 850px) {
+    .hero-watch-canvas {
+        height: 480px;
+    }
+    .watch3d-canvas {
+        min-height: 420px;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero-watch-canvas {
+        height: 390px;
+    }
+    .watch3d-canvas {
+        min-height: 340px;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero-watch-canvas {
+        height: 340px;
+    }
+    .watch3d-canvas {
+        min-height: 300px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .watch3d-canvas {
+        scroll-behavior: auto;
+    }
+}

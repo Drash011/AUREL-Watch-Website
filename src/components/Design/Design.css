@@ -1,0 +1,647 @@
+.design-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 130px 6% 55px;
+    overflow: hidden;
+    background: radial-gradient( ellipse at 50% 45%, rgba(0, 117, 160, 0.09), transparent 48%), linear-gradient( 135deg, #04080d, #08121b 55%, #04090e);
+    isolation: isolate;
+}
+
+.design-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.1;
+    background-image: linear-gradient( rgba(82, 229, 255, 0.12) 1px, transparent 1px), linear-gradient( 90deg, rgba(82, 229, 255, 0.12) 1px, transparent 1px);
+    background-size: 75px 75px;
+    mask-image: linear-gradient( to bottom, transparent, black 20%, black 80%, transparent);
+}
+
+.design-container {
+    position: relative;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.design-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 23px;
+    border-bottom: 1px solid rgba(150, 190, 210, 0.14);
+}
+
+.design-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #e6f4fa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+}
+
+.design-eyebrow-line {
+    width: 34px;
+    height: 1px;
+    background: #52e5ff;
+    box-shadow: 0 0 12px rgba(82, 229, 255, 0.6);
+}
+
+.design-index {
+    color: #637b8d;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.design-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 65px;
+    overflow: hidden;
+}
+
+.design-heading-line {
+    display: block;
+    color: #f1f7fb;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(65px, 8vw, 112px);
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -6px;
+}
+
+.design-heading-accent {
+    color: transparent;
+    background: linear-gradient( 100deg, #e9fbff, #52e5ff 48%, #1686bd);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+.design-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 65px;
+}
+
+.design-intro p {
+    max-width: 530px;
+    margin: 0;
+    color: #9aabb8;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.design-intro-tag {
+    color: #71899a;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-align: right;
+}
+
+.design-products {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr 0.9fr;
+    align-items: stretch;
+    gap: 22px;
+}
+
+.design-product-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid rgba(135, 181, 204, 0.15);
+    background: linear-gradient( 145deg, rgba(14, 29, 42, 0.86), rgba(5, 12, 19, 0.96));
+    transition: border-color 0.4s ease, transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s ease;
+}
+
+.design-product-card:hover {
+    transform: translateY(-9px);
+    border-color: rgba(82, 229, 255, 0.48);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28), 0 0 35px rgba(0, 172, 220, 0.08);
+}
+
+.design-card-main {
+    grid-row: span 1;
+}
+
+.design-card-visual {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: radial-gradient( ellipse at 50% 50%, rgba(16, 107, 143, 0.17), transparent 65%), linear-gradient( 145deg, #101e2a, #071019 70%);
+    isolation: isolate;
+}
+
+.design-card-main .design-card-visual {
+    height: 350px;
+}
+
+.design-card-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.35;
+    background-image: linear-gradient( rgba(82, 229, 255, 0.08) 1px, transparent 1px), linear-gradient( 90deg, rgba(82, 229, 255, 0.08) 1px, transparent 1px);
+    background-size: 35px 35px;
+    mask-image: radial-gradient( ellipse, black, transparent 78%);
+}
+
+.design-visual-glow,
+.design-display-glow,
+.design-strap-glow {
+    position: absolute;
+    width: 65%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: rgba(0, 182, 235, 0.16);
+    filter: blur(65px);
+    pointer-events: none;
+}
+
+.design-orbit {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border: 1px solid rgba(82, 229, 255, 0.17);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.design-orbit-one {
+    width: 82%;
+    height: 48%;
+    animation: designOrbit 20s linear infinite;
+}
+
+.design-orbit-two {
+    width: 65%;
+    height: 70%;
+    border-style: dashed;
+    animation: designOrbitReverse 28s linear infinite;
+}
+
+.design-metal-object {
+    position: relative;
+    width: 165px;
+    height: 205px;
+    transform: perspective(700px) rotateY(-28deg) rotateX(12deg);
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+}
+
+.design-product-card:hover .design-metal-object {
+    transform: perspective(700px) rotateY(-38deg) rotateX(17deg) scale(1.07);
+}
+
+.design-metal-frame {
+    position: absolute;
+    inset: 0;
+    border: 9px solid #8ca6b8;
+    border-radius: 43px;
+    background: linear-gradient( 135deg, #b4c9d7, #253c4d 25%, #07111b 65%, #6c91a8);
+    box-shadow: 12px 13px 20px rgba(0, 0, 0, 0.55), inset 0 0 12px rgba(255, 255, 255, 0.35), 0 0 25px rgba(82, 229, 255, 0.13);
+}
+
+.design-metal-inner {
+    position: absolute;
+    inset: 13px;
+    border: 2px solid rgba(82, 229, 255, 0.7);
+    border-radius: 32px;
+    background: linear-gradient( 145deg, #132a3b, #03090f);
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(82, 229, 255, 0.2);
+}
+
+.design-metal-highlight {
+    position: absolute;
+    top: 12px;
+    left: 22px;
+    width: 5px;
+    height: 65%;
+    border-radius: 10px;
+    background: linear-gradient( to bottom, transparent, #baf5ff, transparent);
+    filter: blur(2px);
+    opacity: 0.8;
+}
+
+.design-metal-dot {
+    position: absolute;
+    right: -21px;
+    top: 65px;
+    width: 13px;
+    height: 43px;
+    border: 2px solid #8faec0;
+    border-radius: 6px;
+    background: linear-gradient( 90deg, #111e29, #b1c8d7, #192936);
+}
+
+.design-visual-number {
+    position: absolute;
+    top: 19px;
+    left: 22px;
+    color: rgba(145, 194, 214, 0.38);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.design-visual-caption {
+    position: absolute;
+    right: 20px;
+    bottom: 19px;
+    color: #7f9bad;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.design-display-object {
+    position: relative;
+    width: 170px;
+    height: 205px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 7px solid #718d9e;
+    border-radius: 42px;
+    background: linear-gradient( 140deg, #263e4f, #070f18 70%);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45), inset 0 0 20px rgba(82, 229, 255, 0.08), 0 0 30px rgba(82, 229, 255, 0.12);
+    transform: perspective(700px) rotateY(18deg) rotateX(8deg);
+    transition: transform 0.7s ease;
+}
+
+.design-product-card:hover .design-display-object {
+    transform: perspective(700px) rotateY(25deg) rotateX(12deg) scale(1.06);
+}
+
+.design-display-circle {
+    position: relative;
+    width: 125px;
+    height: 125px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 2px solid rgba(82, 229, 255, 0.65);
+    border-radius: 50%;
+    background: radial-gradient( circle, rgba(21, 108, 141, 0.24), rgba(2, 9, 16, 0.9));
+    box-shadow: 0 0 22px rgba(82, 229, 255, 0.2), inset 0 0 20px rgba(82, 229, 255, 0.1);
+}
+
+.design-display-time {
+    color: #e6faff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.design-display-date {
+    color: #52e5ff;
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.design-strap-object {
+    position: relative;
+    width: 115px;
+    height: 240px;
+    transform: rotate(-12deg) perspective(600px) rotateY(-15deg);
+    transition: transform 0.7s ease;
+}
+
+.design-product-card:hover .design-strap-object {
+    transform: rotate(-18deg) perspective(600px) rotateY(-25deg) scale(1.08);
+}
+
+.design-strap-band {
+    position: absolute;
+    inset: 0 12px;
+    border: 2px solid #496578;
+    border-radius: 35px;
+    background: linear-gradient( 100deg, #050a10, #1c3548 35%, #0b1722 75%, #38566b);
+    box-shadow: 12px 15px 25px rgba(0, 0, 0, 0.45), inset 3px 0 10px rgba(255, 255, 255, 0.08);
+}
+
+.design-strap-detail {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transform: translate(-50%, -50%);
+}
+
+.design-strap-detail span {
+    width: 12px;
+    height: 12px;
+    border: 1px solid rgba(82, 229, 255, 0.6);
+    border-radius: 50%;
+    background: #040b12;
+    box-shadow: 0 0 8px rgba(82, 229, 255, 0.12);
+}
+
+.design-strap-connector {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    width: 100%;
+    height: 14px;
+    border: 2px solid #9ab7c7;
+    border-radius: 5px;
+    background: linear-gradient( 90deg, #152633, #a5bdca, #1a2e3d);
+    box-shadow: 0 0 12px rgba(82, 229, 255, 0.13);
+}
+
+.design-card-content {
+    min-height: 160px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 24px 22px;
+}
+
+.design-card-label {
+    color: #52cce8;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.design-card-content h3 {
+    margin: 13px 0 10px;
+    color: #eaf5fa;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.design-card-content p {
+    max-width: 290px;
+    margin: 0;
+    color: #8397a6;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.design-card-arrow {
+    flex-shrink: 0;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(82, 229, 255, 0.3);
+    border-radius: 50%;
+    color: #52e5ff;
+    font-size: 17px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.design-product-card:hover .design-card-arrow {
+    transform: rotate(45deg);
+    background: rgba(82, 229, 255, 0.12);
+}
+
+.design-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    margin-top: 65px;
+    padding: 30px 0;
+    border-top: 1px solid rgba(150, 190, 210, 0.14);
+    border-bottom: 1px solid rgba(150, 190, 210, 0.14);
+}
+
+.design-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.design-detail-number {
+    color: #52e5ff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.design-detail h4 {
+    margin: 3px 0 9px;
+    color: #dceaf1;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.design-detail p {
+    margin: 0;
+    color: #788d9c;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.design-bottom-note {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 24px;
+    color: #667e8f;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.design-bottom-symbol {
+    color: #52e5ff;
+}
+
+@keyframes designOrbit {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes designOrbitReverse {
+    from {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+}
+
+@media (max-width: 1100px) {
+    .design-section {
+        padding: 115px 5% 45px;
+    }
+    .design-heading-line {
+        font-size: clamp(60px, 8vw, 90px);
+    }
+    .design-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .design-card-main {
+        grid-column: span 2;
+    }
+    .design-card-main .design-card-visual {
+        height: 380px;
+    }
+    .design-card-visual {
+        height: 320px;
+    }
+}
+
+@media (max-width: 750px) {
+    .design-heading {
+        margin-top: 55px;
+    }
+    .design-heading-line {
+        font-size: clamp(52px, 10vw, 75px);
+        letter-spacing: -4px;
+    }
+    .design-intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        margin-bottom: 45px;
+    }
+    .design-intro-tag {
+        text-align: left;
+    }
+    .design-products {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .design-card-main {
+        grid-column: auto;
+    }
+    .design-card-main .design-card-visual,
+    .design-card-visual {
+        height: 330px;
+    }
+    .design-details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 45px;
+    }
+}
+
+@media (max-width: 550px) {
+    .design-section {
+        padding: 100px 6% 35px;
+    }
+    .design-topline {
+        align-items: flex-start;
+    }
+    .design-eyebrow {
+        gap: 8px;
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+    .design-eyebrow-line {
+        width: 22px;
+    }
+    .design-index {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+    .design-heading {
+        margin-top: 48px;
+    }
+    .design-heading-line {
+        font-size: clamp(47px, 10.8vw, 62px);
+        letter-spacing: -3px;
+    }
+    .design-intro {
+        margin-top: 23px;
+        margin-bottom: 35px;
+    }
+    .design-intro p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+    .design-card-main .design-card-visual,
+    .design-card-visual {
+        height: 290px;
+    }
+    .design-metal-object {
+        transform: perspective(700px) rotateY(-28deg) rotateX(12deg) scale(0.85);
+    }
+    .design-display-object {
+        transform: perspective(700px) rotateY(18deg) rotateX(8deg) scale(0.88);
+    }
+    .design-strap-object {
+        transform: rotate(-12deg) perspective(600px) rotateY(-15deg) scale(0.9);
+    }
+    .design-card-content {
+        min-height: 145px;
+        padding: 20px 17px;
+    }
+    .design-card-content h3 {
+        font-size: 17px;
+    }
+    .design-card-content p {
+        font-size: 11px;
+    }
+    .design-details {
+        padding: 25px 0;
+    }
+    .design-bottom-note {
+        font-size: 6px;
+        letter-spacing: 0.8px;
+    }
+}
+
+@media (max-width: 380px) {
+    .design-heading-line {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+    .design-card-visual {
+        height: 260px;
+    }
+    .design-card-arrow {
+        width: 30px;
+        height: 30px;
+    }
+    .design-bottom-note {
+        gap: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .design-orbit-one,
+    .design-orbit-two {
+        animation: none;
+    }
+    .design-product-card,
+    .design-metal-object,
+    .design-display-object,
+    .design-strap-object {
+        transition: none;
+    }
+}
